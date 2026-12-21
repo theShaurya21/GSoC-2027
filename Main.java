@@ -3,6 +3,7 @@ public class Main {
 
         System.out.println("Hello GSoC 2027!");
         System.out.println("I am learning Open Source.");
+        System.out.println("Learning Git collaboration!");
 
     }
 }
